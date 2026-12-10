@@ -1,1 +1,32 @@
 /* colores, fuentes, reset (variables :root) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --texto-botones: #111111;
+    --fondo: #FFFFFF;
+    --fondo-fotos-producto: #F5F5F5;
+    --texto-secundario: #757575;
+    --bordes-lineas: #E5E5E5;
+    --acento: #D43F21; /* para ofertas */
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto-botones);
+    line-height: 1,5;
+}
+
+h1, h2, h3 {
+    font-family:'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; text-decoration: none; }
