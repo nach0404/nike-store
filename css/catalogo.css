@@ -1,0 +1,263 @@
+
+/* =====================================
+   CATÁLOGO DE PRODUCTOS
+===================================== */
+
+.catalogo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+
+/* PRESENTACIÓN */
+
+.catalogo-intro {
+    margin-bottom: 35px;
+}
+
+.catalogo-intro h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.catalogo-intro p {
+    color: var(--texto-secundario);
+    font-size: 16px;
+}
+
+
+/* GRILLA DE PRODUCTOS */
+
+.catalogo-productos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+/* TARJETAS */
+
+.producto-card {
+    background: var(--fondo);
+    padding: 18px;
+    border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    min-width: 0;
+}
+
+
+/* IMAGEN DEL PRODUCTO */
+
+.producto-imagen {
+    position: relative;
+    background: var(--fondo-fotos-producto);
+    border-radius: 24px;
+    min-height: 280px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+
+/* ETIQUETAS */
+
+.etiqueta-producto {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 1;
+    background: var(--fondo);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.favorito {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 1;
+    background: var(--fondo);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+
+/* COLORES DISPONIBLES */
+
+.producto-colores {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 18px 0;
+}
+
+.color {
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    border: 1px solid var(--bordes-lineas);
+}
+
+.color-naranja {
+    background: #F28C4B;
+}
+
+.color-azul {
+    background: #42465B;
+}
+
+.color-verde {
+    background: #20BDA2;
+}
+
+.color-celeste {
+    background: #D4E2F3;
+}
+
+.color-gris {
+    background: #E9E9E9;
+}
+
+.color-negro {
+    background: #111111;
+}
+
+.color-blanco {
+    background: #FFFFFF;
+}
+
+.color-rojo {
+    background: #D43F21;
+}
+
+.mas-colores {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+
+/* INFORMACIÓN DEL PRODUCTO */
+
+.producto-info h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.producto-categoria {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.producto-precio {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+
+/* BOTONES */
+
+.producto-acciones {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn-detalles,
+.btn-carrito {
+    flex: 1;
+    padding: 16px 10px;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-detalles {
+    background: #EEEEEE;
+    color: var(--texto-botones);
+}
+
+.btn-detalles:hover {
+    background: #DDDDDD;
+}
+
+.btn-carrito {
+    background: var(--texto-botones);
+    color: var(--fondo);
+}
+
+.btn-carrito:hover {
+    background: var(--acento);
+}
+
+
+/* RESPONSIVE - TABLETS */
+
+@media (max-width: 700px) {
+
+    .catalogo-productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .producto-card {
+        padding: 12px;
+    }
+
+    .producto-imagen {
+        min-height: 0;
+    }
+
+    .producto-info h2 {
+        font-size: 21px;
+    }
+
+    .btn-detalles,
+    .btn-carrito {
+        font-size: 12px;
+        padding: 13px 7px;
+    }
+}
+
+
+/* RESPONSIVE - CELULARES */
+
+@media (max-width: 450px) {
+
+    .catalogo {
+        width: 94%;
+        padding: 30px 0;
+    }
+
+    .catalogo-intro h1 {
+        font-size: 32px;
+    }
+
+    .catalogo-productos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .producto-card {
+        padding: 15px;
+    }
+
+    .producto-info h2 {
+        font-size: 23px;
+    }
+
+    .btn-detalles,
+    .btn-carrito {
+        font-size: 14px;
+    }
+
+}

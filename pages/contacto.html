@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Nike Store</title>
+
+    <!-- Estilos generales y del sitio -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/contacto.css">
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="encabezado">
+        <nav class="navegacion">
+            <a href="../index.html" class="logo">NIKE</a>
+
+            <div class="enlaces-navegacion">
+                <a href="../index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="carrito.html">Carrito</a>
+                <a href="contacto.html" class="activo">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contacto">
+
+        <section class="contacto-intro">
+            <h1>Estamos para ayudarte</h1>
+            <p>¿Tenés alguna consulta? Completá el formulario y ponete en contacto con nosotros.</p>
+        </section>
+
+        <div class="contacto-contenido">
+
+            <!-- Formulario -->
+            <section class="formulario-contenedor">
+                <h2>Envianos un mensaje</h2>
+
+                <form class="formulario-contacto">
+
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ingresá tu nombre"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="email">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="asunto">Asunto</label>
+                        <input
+                            type="text"
+                            id="asunto"
+                            name="asunto"
+                            placeholder="¿Sobre qué querés consultarnos?"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Escribí tu consulta..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+            </section>
+
+            <!-- Información de contacto -->
+            <aside class="informacion-contacto">
+                <h2>Información de contacto</h2>
+
+                <div class="dato-contacto">
+                    <h3>Correo electrónico</h3>
+                    <p>contacto@nikestore.com</p>
+                </div>
+
+                <div class="dato-contacto">
+                    <h3>Teléfono</h3>
+                    <p>+54 11 1234-5678</p>
+                </div>
+
+                <div class="dato-contacto">
+                    <h3>Horario de atención</h3>
+                    <p>Lunes a viernes</p>
+                    <p>De 9:00 a 18:00 hs.</p>
+                </div>
+
+                <div class="dato-contacto">
+                    <h3>Seguinos</h3>
+                    <p>Instagram: @nikestore</p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+        <p>© 2026 Nike Store. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
