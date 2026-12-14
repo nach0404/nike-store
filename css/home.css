@@ -1,0 +1,41 @@
+.hero {
+    background-image: url("../img/banner/nike-air3.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 48px;
+    align-items: flex-start;
+}
+
+.hero h1, .hero p {
+    color: var(--fondo);
+    margin-bottom: 6px;
+}
+
+.hero h1 {
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.destacados {
+    background: var(--fondo);
+    padding: 48px;
+}
+
+.grilla {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.destacados h2 {
+    margin-bottom: 14px;
+}
+

@@ -1,1 +1,39 @@
 /* botones, tarjetas, formularios */
+
+.btn {
+    background: var(--texto-botones);
+    color: var(--fondo);
+    padding: 12px 24px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: 4px;
+}
+
+.btn:hover {
+    color: var(--texto-secundario);
+}
+
+.tarjeta img {
+    background: var(--fondo-fotos-producto);
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    margin-top: 8px;
+    font-family: inherit;
+    text-transform: none;
+}
+
+.categoria {
+    color: var(--texto-secundario);
+    margin-top: 2px;
+
+}
+
+.precio {
+    font-weight: bold;
+    margin-top: 2px;
+
+}
