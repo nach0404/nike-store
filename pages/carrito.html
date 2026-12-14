@@ -22,18 +22,26 @@
 <body>
 
     <!-- Encabezado-->
-    <header class="encabezado">
-        <nav class="navegacion">
-            <a href="../index.html" class="logo">NIKE</a>
+    
+<header>
+    <nav>
+        <p>Nike</p>
 
-            <div class="enlaces-navegacion">
-                <a href="../index.html">Inicio</a>
-                <a href="catalogo.html">Catálogo</a>
-                <a href="carrito.html" class="activo">Carrito</a>
-                <a href="contacto.html">Contacto</a>
-            </div>
-        </nav>
-    </header>
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Novedades</a></li>
+            <li><a href="catalogo.html">Hombre</a></li>
+            <li><a href="catalogo.html">Mujer</a></li>
+            <li><a href="catalogo.html">Ofertas</a></li>
+        </ul>
+
+        <div class="acciones">
+            <a href="carrito.html">Carrito</a>
+            <a href="catalogo.html">Buscar</a>
+        </div>
+    </nav>
+</header>
+
 
     <main class="carrito">
 
@@ -49,22 +57,24 @@
 
                 <article class="carrito-item">
                     <div class="carrito-imagen">
-                        <!-- Imagen pendiente de agregar -->
+                        <div class="carrito-imagen">
+                         <img src="../img/productos/Nike Dunk Low (niños).jpg" alt="Nike Dunk Low">
+                        </div>
                     </div>
 
                     <div class="carrito-detalle">
-                        <h2>Nike Dunk Low Retro</h2>
-                        <p class="carrito-categoria">Zapatillas para hombre</p>
-                        <p class="carrito-talle">Talle: 42</p>
+                        <h2>Nike Dunk Low</h2>
+                        <p class="carrito-categoria">Zapatillas para niños</p>
+                        <p class="carrito-talle">Talle: 20</p>
                         <p class="carrito-cantidad">Cantidad: 1</p>
-                        <p class="carrito-precio">$199.999</p>
+                        <p class="carrito-precio">$149.999</p>
                         <a href="catalogo.html" class="eliminar-producto">Volver al catálogo</a>
                     </div>
                 </article>
 
                 <article class="carrito-item">
                     <div class="carrito-imagen">
-                        <!-- Imagen pendiente de agregar -->
+                        <img src="../img/productos/air-force-1.webp" alt="Nike Air Force 1 '07">
                     </div>
 
                     <div class="carrito-detalle">
@@ -72,7 +82,7 @@
                         <p class="carrito-categoria">Zapatillas para hombre</p>
                         <p class="carrito-talle">Talle: 41</p>
                         <p class="carrito-cantidad">Cantidad: 1</p>
-                        <p class="carrito-precio">$219.999</p>
+                        <p class="carrito-precio">$299.999</p>
                         <a href="catalogo.html" class="eliminar-producto">Volver al catálogo</a>
                     </div>
                 </article>
@@ -85,7 +95,7 @@
 
                 <div class="resumen-linea">
                     <span>Productos (2)</span>
-                    <span>$419.998</span>
+                    <span>$449.998</span>
                 </div>
 
                 <div class="resumen-linea">
@@ -95,10 +105,12 @@
 
                 <div class="resumen-total">
                     <span>Total</span>
-                    <span>$419.998</span>
+                    <span>$449.998</span>
                 </div>
 
-                <a href="#" class="btn-finalizar">Finalizar compra</a>
+                <a href="compra-finalizada.html" class="btn-finalizar">
+                     Finalizar compra
+                    </a>
                 <a href="catalogo.html" class="btn-seguir">Seguir comprando</a>
             </aside>
 
@@ -106,9 +118,39 @@
     </main>
 
     <!-- Pie de página-->
-    <footer class="pie-pagina">
-        <p>© 2026 Nike Store. Todos los derechos reservados.</p>
-    </footer>
+    
+<footer>
+    <div class="columnas">
+
+        <div>
+            <h3>Ayuda</h3>
+            <ul>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="tel:+542475723847">Teléfono</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Tienda</h3>
+            <ul>
+                <li><a href="../index.html">Nike</a></li>
+                <li><a href="catalogo.html">Ver catálogo</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Redes</h3>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">X</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <p>&copy; Proyecto educativo, sin fines comerciales</p>
+</footer>
+
 
 </body>
 </html>
