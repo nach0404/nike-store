@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
-    
+
     <link rel="stylesheet" href="./css/base.css">
     <link rel="stylesheet" href="./css/layout.css">
     <link rel="stylesheet" href="./css/components.css">
@@ -17,17 +17,19 @@
 <body>
     <header>
         <nav>
-            <p>Nike</p> <!--temporal-->
+            <img src="./img/iconos/nike-4-2.svg" alt="nike" class="logo">
             <ul>
-                <li><a href="">Novedades</a></li>
-                <li><a href="">Hombre</a></li>
-                <li><a href="">Mujer</a></li>
-                <li><a href="">Niños</a></li>
-                <li><a href="">Ofertas</a></li>
+                <li><a href="./pages/catalogo.html">Novedades</a></li>
+                <li><a href="./pages/catalogo.html">Hombre</a></li>
+                <li><a href="./pages/catalogo.html">Mujer</a></li>
+                <li><a href="./pages/catalogo.html">Niños</a></li>
+                <li><a href="./pages/catalogo.html">Ofertas</a></li>
             </ul>
             <div class="acciones">
-                <a href="./pages/carrito.html">Carrito</a>
-                <p>Lupa</p> <!--temporal-->
+                
+                <a href="./pages/carrito.html"><img src="./img/iconos/cart.svg" alt="carrito"></a>
+
+                <img src="./img/iconos/search.svg" alt="busqueda">
             </div>
         </nav>
     </header>
@@ -36,56 +38,66 @@
         <section class="hero">
             <h1>Just do it</h1>
             <p>Diseñadas para correr. Hechas para destacar</p>
-            <a href="" class="btn">Ver colección</a>
+            <a href="./pages/catalogo.html" class="btn">Ver colección</a>
         </section>
 
         <section class="destacados">
             <h2>Destacados</h2>
+
             <div class="grilla">
-                <article class="tarjeta">
-                    <img src="./img/productos/air-force-1.webp" alt="Zapatillas Air Force 1">
-                    <h3>Air Force 1</h3>
-                    <p class="categoria">Calzados lifestyle</p>
-                    <p class="precio">$299.999</p>
-                </article>
 
-                <article class="tarjeta">
-                    <img src="./img/productos/air-liquid-max.webp" alt="Zapatilla Air Liquid Max">
-                    <h3>Air Liquid Max</h3>
-                    <p class="categoria">Calzados de running</p>
-                    <p class="precio">$289.999</p>
-                </article>
+                <a href="./pages/producto.html">
+                    <article class="tarjeta">
+                        <img src="./img/productos/air-force-1.webp" alt="Zapatillas Air Force 1">
+                        <h3>Air Force 1</h3>
+                        <p class="categoria">Calzados lifestyle</p>
+                        <p class="precio">$299.999</p>
+                    </article>
+                </a>
 
-                <article class="tarjeta">
-                    <img src="./img/productos/air-max-90.webp" alt="Zapatillas Air Max 90">
-                    <h3>Air Max 90</h3>
-                    <p class="categoria">Calzados de hombre</p>
-                    <p class="precio">$269.999</p>
-                </article>
+                <a href="./pages/producto.html">
+                    <article class="tarjeta">
+                        <img src="./img/productos/air-liquid-max.webp" alt="Zapatilla Air Liquid Max">
+                        <h3>Air Liquid Max</h3>
+                        <p class="categoria">Calzados de running</p>
+                        <p class="precio">$289.999</p>
+                    </article>
+                </a>
 
-                <article class="tarjeta">
-                    <img src="./img/productos/jordan-willow.webp" alt="Sandalias Jordan Willow">
-                    <h3>Jordan Willow</h3>
-                    <p class="categoria">Calzados de mujer</p>
-                    <p class="precio">$129.999</p>
-                </article>
+                <a href="./pages/producto.html">
+                    <article class="tarjeta">
+                        <img src="./img/productos/air-max-90.webp" alt="Zapatillas Air Max 90">
+                        <h3>Air Max 90</h3>
+                        <p class="categoria">Calzados de hombre</p>
+                        <p class="precio">$269.999</p>
+                    </article>
+                </a>
+    
+                <a href="./pages/producto.html">
+                    <article class="tarjeta">
+                        <img src="./img/productos/jordan-willow.webp" alt="Sandalias Jordan Willow">
+                        <h3>Jordan Willow</h3>
+                        <p class="categoria">Calzados de mujer</p>
+                        <p class="precio">$129.999</p>
+                    </article>
+                </a>
             </div>
         </section>
 
         <section class="categorias">
             <h2>Categorías</h2>
             <div class="grilla-categorias">
-                    <a href="" class="bloque-categorias">
+                    <a href="./pages/catalogo.html" class="bloque-categorias">
                         <img src="./img/productos/mind-002-flyknit.webp" alt="Zapatillas de hombre">
                         <p>Hombre</p>
                     </a>
 
-                    <a href="" class="bloque-categorias">
+                    <a href="./pages/catalogo.html" class="bloque-categorias">
                         <img src="./img/productos/jordan-4retro-iced-carmine.webp" alt="Zapatillas de mujer">
                         <p>Mujer</p>
                     </a>
 
-                    <a href="" class="bloque-categorias">
+                    <a href="./pages/catalogo.html" class="bloque-categorias">
                         <img src="./img/productos/court-borough-low.webp" alt="Zapatillas para niño/a">
                         <p>Niño/a</p>
                     </a>
@@ -106,16 +118,16 @@
             <div>
                 <h3>Tienda</h3>
                 <ul>
-                    <li><a href="">Nike</a></li>
-                    <li><a href="">Descarga la app!</a></li>
+                    <li><a href="index.html">Nike</a></li>
+                    <li><a href="catalogo.html">Ver catálogo</a></li>
                 </ul>
             </div>
 
             <div>
                 <h3>Redes</h3>
                 <ul>
-                    <li><a href="">Instagram</a></li>
-                    <li><a href="">X</a></li>
+                    <li><a href="index.html">Instagram</a></li>
+                    <li><a href="index.html">X</a></li>
                 </ul>
             </div>
         </div>

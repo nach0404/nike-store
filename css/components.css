@@ -21,7 +21,6 @@
 }
 
 .tarjeta h3 {
-    margin-top: 8px;
     font-family: inherit;
     text-transform: none;
 }
@@ -35,5 +34,4 @@
 .precio {
     font-weight: bold;
     margin-top: 2px;
-
 }
