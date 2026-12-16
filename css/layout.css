@@ -72,3 +72,25 @@ main {
     flex: 1;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 24px;
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        width: 100%;
+        order: 3;
+        overflow-x: auto;
+    }
+
+    .columnas {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
